@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Optimization -->
+  <title>Varun U | Electronics & Semiconductor Research Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of Varun U, Electronics Engineering student at VIT Chennai specializing in VLSI Design, FPGA Development, Embedded Systems, Semiconductor Devices, and AI-Driven Signal Processing. Explore research, publications, and featured projects.">
+  <meta name="keywords" content="Varun U, Electronics Engineering, VIT Chennai, VLSI Design, FPGA, Semiconductor, Embedded Systems, GaN HEMT, TCAD, Verilog, DSP">
+  <meta name="author" content="Varun U">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Varun U | Electronics & Semiconductor Research Engineer Portfolio">
+  <meta property="og:description" content="Designing intelligent hardware systems at the intersection of semiconductors, embedded computing, AI, and signal processing.">
+  <meta property="og:url" content="https://varunu.github.io">
+  <meta property="og:image" content="assets/og-image.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Varun U | Electronics & Semiconductor Research Engineer Portfolio">
+  <meta property="twitter:description" content="Designing intelligent hardware systems at the intersection of semiconductors, embedded computing, AI, and signal processing.">
+  
+  <!-- Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Custom Styling -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Canvas for Global Signal Traces -->
+  <canvas id="signal-bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Glassmorphic Header Navigation -->
+  <header id="nav-header">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" id="nav-logo-link">
+        <span class="logo-node"></span>
+        <span class="logo-text">VARUN U.</span>
+      </a>
+      <nav class="nav-menu" id="nav-menu-bar" role="navigation" aria-label="Main Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#research" class="nav-link">Research</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#contact" class="nav-link nav-cta">Get in Touch</a>
+      </nav>
+      <button class="menu-toggle" id="mobile-menu-btn" aria-label="Toggle navigation menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <!-- Main Container -->
+  <main id="main-content">
+
+    <!-- SECTION 1: HERO -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot animate-pulse"></span>
+            <span class="badge-text">VIT CHENNAI • ELECTRONICS ENGINEERING</span>
+          </div>
+          <h1 class="hero-title">
+            Designing the Next Generation of <span class="text-glow">Intelligent Electronic Systems</span>
+          </h1>
+          <p class="hero-subtitle">
+            Electronics Engineering student specializing in VLSI Design, FPGA Development, Embedded Systems, Semiconductor Devices, and AI-Driven Signal Processing.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary magnetic" id="hero-cta-work">
+              <span>View My Work</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary magnetic" id="hero-cta-resume">
+              <span>Download Resume</span>
+              <i data-lucide="download"></i>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual-container">
+          <!-- Live Interactive Wafer/Circuit Canvas -->
+          <canvas id="wafer-simulator" aria-label="Interactive Semiconductor Wafer Simulator"></canvas>
+          <div class="canvas-overlay-specs">
+            <div class="spec-row"><span>SYS_CLOCK:</span> <span class="text-blue">125.00 MHz</span></div>
+            <div class="spec-row"><span>FAB_NODE:</span> <span class="text-blue">GaN 650V Power-HEMT</span></div>
+            <div class="spec-row"><span>FPGA_BOARD:</span> <span class="text-blue">Intel Cyclone V</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: ABOUT -->
+    <section id="about" class="about-section scroll-reveal">
+      <div class="container grid-two-col">
+        <div class="about-visual">
+          <div class="portrait-box">
+            <!-- Dynamic high-tech vector circuit outline instead of generic placeholder -->
+            <svg class="circuit-portrait-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="circle-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#2563EB" stop-opacity="0.15" />
+                  <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.05" />
+                </linearGradient>
+                <linearGradient id="line-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#2563EB" />
+                  <stop offset="100%" stop-color="#38BDF8" />
+                </linearGradient>
+              </defs>
+              <!-- Silicon Wafer Grids -->
+              <circle cx="100" cy="100" r="85" fill="url(#circle-grad)" stroke="url(#line-grad)" stroke-width="1" />
+              <circle cx="100" cy="100" r="70" fill="none" stroke="#2563EB" stroke-opacity="0.2" stroke-dasharray="5 5" />
+              <line x1="100" y1="15" x2="100" y2="185" stroke="#2563EB" stroke-opacity="0.3" stroke-width="0.75" />
+              <line x1="15" y1="100" x2="185" y2="100" stroke="#2563EB" stroke-opacity="0.3" stroke-width="0.75" />
+              <!-- Substrate and logic gate traces -->
+              <rect x="75" y="75" width="50" height="50" rx="4" fill="#FFFFFF" stroke="url(#line-grad)" stroke-width="1.5" class="wafer-center-die" />
+              <path d="M 100,75 L 100,50 L 60,50" fill="none" stroke="url(#line-grad)" stroke-width="1.2" stroke-dasharray="100" stroke-dashoffset="0" />
+              <path d="M 100,125 L 100,150 L 140,150" fill="none" stroke="url(#line-grad)" stroke-width="1.2" />
+              <path d="M 75,100 L 40,100 L 40,130" fill="none" stroke="url(#line-grad)" stroke-width="1.2" />
+              <path d="M 125,100 L 160,100 L 160,70" fill="none" stroke="url(#line-grad)" stroke-width="1.2" />
+              <!-- Semiconductor junctions -->
+              <circle cx="60" cy="50" r="3" fill="#2563EB" />
+              <circle cx="140" cy="150" r="3" fill="#38BDF8" />
+              <circle cx="40" cy="130" r="3" fill="#38BDF8" />
+              <circle cx="160" cy="70" r="3" fill="#2563EB" />
+              <!-- Central IC details -->
+              <text x="100" y="104" text-anchor="middle" font-family="'Outfit', sans-serif" font-size="10" font-weight="600" fill="#111827">V_U</text>
+            </svg>
+            <div class="portrait-glow"></div>
+          </div>
+        </div>
+        <div class="about-text-content">
+          <h2 class="section-title">About Me</h2>
+          <p class="about-narrative">
+            I am a highly motivated B.Tech Electronics Engineering student (specializing in **VLSI Design and Technology**) at **VIT Chennai** (Graduation 2028). I operate at the intersection of core semiconductor physics, digital systems architectures, and hardware-software systems validation.
+          </p>
+          <p class="about-narrative">
+            My engineering philosophy centers around **intelligent and energy-efficient hardware**. From modeling high-voltage field plates in TCAD to implementing digital signal processing matrices in Verilog and designing real-time embedded systems, my work focuses on robust, real-world physical and digital computing systems.
+          </p>
+          
+          <h3 class="subsection-title">Core Disciplines & Interests</h3>
+          <div class="interests-grid">
+            <div class="interest-item">
+              <i data-lucide="cpu" class="interest-icon"></i>
+              <span>Semiconductor Devices</span>
+            </div>
+            <div class="interest-item">
+              <i data-lucide="layers" class="interest-icon"></i>
+              <span>VLSI Design</span>
+            </div>
+            <div class="interest-item">
+              <i data-lucide="binary" class="interest-icon"></i>
+              <span>FPGA Systems</span>
+            </div>
+            <div class="interest-item">
+              <i data-lucide="hard-drive" class="interest-icon"></i>
+              <span>Embedded Computing</span>
+            </div>
+            <div class="interest-item">
+              <i data-lucide="activity" class="interest-icon"></i>
+              <span>Signal Processing</span>
+            </div>
+            <div class="interest-item">
+              <i data-lucide="battery-charging" class="interest-icon"></i>
+              <span>Energy-Efficient Hardware</span>
+            </div>
+            <div class="interest-item">
+              <i data-lucide="brain" class="interest-icon"></i>
+              <span>AI for Electronics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: EXPERIENCE -->
+    <section id="experience" class="experience-section scroll-reveal">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Career Milestones</span>
+          <h2 class="section-title">Professional Experience</h2>
+        </div>
+        
+        <div class="timeline-wrapper">
+          <!-- Timeline Vertical Microstrip Trace -->
+          <div class="timeline-progress-bar" id="experience-timeline-line"></div>
+          
+          <!-- Experience Card 1 -->
+          <div class="timeline-item left-item" id="exp-1">
+            <div class="timeline-dot-connector">
+              <span class="inner-pulse-dot"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="card-header">
+                <div class="role-logo-box">
+                  <i data-lucide="plane"></i>
+                </div>
+                <div>
+                  <h3 class="role-title">Electronics Intern</h3>
+                  <p class="company-name">Eagle Eye Drones</p>
+                </div>
+                <div class="role-period">May 2026 – Present</div>
+              </div>
+              <div class="card-body">
+                <p class="role-desc">
+                  Working heavily on hardware subsystem integration, drone electrical networks validation, and sensor signal path integrity optimization.
+                </p>
+                <ul class="role-bullets">
+                  <li>Integrated and validated multi-component avionics electronics subsystems, ensuring rigorous EMI shielding and power-supply decoupling.</li>
+                  <li>Conducted precise hardware validation using oscilloscopes, logic analyzers, and digital multimeters to analyze real-time high-speed signals.</li>
+                  <li>Engineered flight-controller and telemetry subsystem sensor interfaces (SPI, I2C, UART) for real-time drone metrics propagation.</li>
+                  <li>Resolved signal drift and power distribution noise glitches, optimizing overall embedded systems stability and flight autonomy metrics by 15%.</li>
+                </ul>
+                <div class="card-tags">
+                  <span class="tag">Avionics</span>
+                  <span class="tag">Embedded Systems</span>
+                  <span class="tag">Sensor Interfacing</span>
+                  <span class="tag">Hardware Testing</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience Card 2 -->
+          <div class="timeline-item right-item" id="exp-2">
+            <div class="timeline-dot-connector">
+              <span class="inner-pulse-dot"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="card-header">
+                <div class="role-logo-box">
+                  <i data-lucide="bot"></i>
+                </div>
+                <div>
+                  <h3 class="role-title">Business Development Intern</h3>
+                  <p class="company-name">Mafkin Robotics</p>
+                </div>
+                <div class="role-period">January 2026 – Present</div>
+              </div>
+              <div class="card-body">
+                <p class="role-desc">
+                  Bridging the gap between engineering complexity and customer solutions. Drafting technical documentation, presenting live hardware demonstrations, and driving client engagement.
+                </p>
+                <ul class="role-bullets">
+                  <li>Authored detailed robotic system integration guides, technical specifications, and API documentation for industrial clients.</li>
+                  <li>Delivered deep-tech product demonstrations showcasing robotic payload kinetics, motor control precision, and software integration layers.</li>
+                  <li>Collaborated across engineering and outreach teams to align robotic hardware iterations with specific B2B client requirements.</li>
+                </ul>
+                <div class="card-tags">
+                  <span class="tag">Tech Documentation</span>
+                  <span class="tag">Product Demos</span>
+                  <span class="tag">B2B Engagement</span>
+                  <span class="tag">Cross-functional</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: RESEARCH -->
+    <section id="research" class="research-section scroll-reveal">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Academic Contributions</span>
+          <h2 class="section-title">Semiconductor Research & Projects</h2>
+        </div>
+
+        <div class="grid-two-col research-grid">
+          <!-- Research Card 1 -->
+          <div class="research-card tilt-card" id="res-1">
+            <div class="research-badge-row">
+              <span class="status-badge status-active">Active Research</span>
+              <div class="res-icon"><i data-lucide="layers"></i></div>
+            </div>
+            <h3 class="research-title">Source-Connected Field Plates for High-Voltage 650V GaN HEMTs</h3>
+            <p class="research-abstract">
+              Optimizing field plate geometries in high-voltage Gallium Nitride (GaN) High Electron Mobility Transistors (HEMTs) to improve electric field distribution and maximize critical breakdown voltage.
+            </p>
+            
+            <!-- Graphic schematic for GaN HEMT -->
+            <div class="schematic-container">
+              <svg class="schematic-svg" viewBox="0 0 300 120" xmlns="http://www.w3.org/2000/svg">
+                <!-- Source, Gate, Drain Regions -->
+                <rect x="20" y="70" width="40" height="20" rx="2" fill="#E5E7EB" stroke="#111827" stroke-width="1.2" />
+                <rect x="240" y="70" width="40" height="20" rx="2" fill="#E5E7EB" stroke="#111827" stroke-width="1.2" />
+                <rect x="100" y="45" width="30" height="15" rx="1" fill="#38BDF8" fill-opacity="0.3" stroke="#2563EB" stroke-width="1.2" />
+                
+                <!-- Field plate extension source-connected -->
+                <path d="M 40,70 L 40,30 L 120,30 L 120,45" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="4 2" />
+                
+                <!-- Labels -->
+                <text x="40" y="82" text-anchor="middle" font-family="'Inter', sans-serif" font-size="8" font-weight="600" fill="#111827">Source</text>
+                <text x="115" y="55" text-anchor="middle" font-family="'Inter', sans-serif" font-size="8" font-weight="600" fill="#111827">Gate</text>
+                <text x="260" y="82" text-anchor="middle" font-family="'Inter', sans-serif" font-size="8" font-weight="600" fill="#111827">Drain</text>
+                
+                <text x="80" y="22" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7" font-weight="500" fill="#2563EB">Source Field Plate</text>
+                
+                <!-- Channel representation -->
+                <line x1="20" y1="90" x2="280" y2="90" stroke="#111827" stroke-width="0.8" stroke-dasharray="2 2" />
+                <text x="150" y="102" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7" fill="#4B5563">2DEG Channel (AlGaN/GaN)</text>
+              </svg>
+            </div>
+            
+            <div class="research-highlights">
+              <span class="hl-item"><span class="hl-dot"></span>Semiconductor Physics</span>
+              <span class="hl-item"><span class="hl-dot"></span>Power Electronics</span>
+              <span class="hl-item"><span class="hl-dot"></span>TCAD Simulation</span>
+              <span class="hl-item"><span class="hl-dot"></span>GaN Devices</span>
+            </div>
+          </div>
+
+          <!-- Research Card 2 -->
+          <div class="research-card tilt-card" id="res-2">
+            <div class="research-badge-row">
+              <span class="status-badge status-progress">In Progress</span>
+              <div class="res-icon"><i data-lucide="shield-check"></i></div>
+            </div>
+            <h3 class="research-title">Hardware Authentication System using Peak Detector and Window Comparator</h3>
+            <p class="research-abstract">
+              Developing non-cloneable physical hardware security modules (PUFs) utilizing process-variation-induced analog signal variations and comparator thresholds.
+            </p>
+            
+            <!-- Graphic schematic for Peak Detector -->
+            <div class="schematic-container">
+              <svg class="schematic-svg" viewBox="0 0 300 120" xmlns="http://www.w3.org/2000/svg">
+                <!-- Operational Amplifier symbol -->
+                <polygon points="60,30 60,90 120,60" fill="none" stroke="#111827" stroke-width="1.5" />
+                <text x="70" y="48" font-family="'Inter', sans-serif" font-size="10" fill="#111827">-</text>
+                <text x="70" y="78" font-family="'Inter', sans-serif" font-size="10" fill="#111827">+</text>
+                
+                <!-- Connections -->
+                <line x1="20" y1="75" x2="60" y2="75" stroke="#111827" stroke-width="1.2" />
+                <text x="15" y="78" font-family="'Inter', sans-serif" font-size="7" fill="#111827">V_in</text>
+                
+                <!-- Diode -->
+                <line x1="120" y1="60" x2="150" y2="60" stroke="#111827" stroke-width="1.2" />
+                <polygon points="150,50 150,70 160,60" fill="#111827" />
+                <line x1="160" y1="50" x2="160" y2="70" stroke="#111827" stroke-width="1.5" />
+                
+                <!-- Output capacitor and load resistor -->
+                <line x1="160" y1="60" x2="220" y2="60" stroke="#111827" stroke-width="1.2" />
+                
+                <!-- Capacitor -->
+                <line x1="190" y1="60" x2="190" y2="80" stroke="#111827" stroke-width="1.2" />
+                <line x1="180" y1="80" x2="200" y2="80" stroke="#111827" stroke-width="1.5" />
+                <line x1="180" y1="84" x2="200" y2="84" stroke="#111827" stroke-width="1.5" />
+                <line x1="190" y1="84" x2="190" y2="100" stroke="#111827" stroke-width="1.2" />
+                
+                <!-- Ground symbol -->
+                <line x1="185" y1="100" x2="195" y2="100" stroke="#111827" stroke-width="1.2" />
+                <line x1="188" y1="103" x2="192" y2="103" stroke="#111827" stroke-width="1.2" />
+                
+                <text x="235" y="63" font-family="'Inter', sans-serif" font-size="7" fill="#2563EB">V_peak</text>
+                <circle cx="220" cy="60" r="2.5" fill="#2563EB" />
+                <text x="202" y="78" font-family="'Inter', sans-serif" font-size="7" fill="#4B5563">C_hold</text>
+                
+                <!-- Feedback loop -->
+                <path d="M 220,60 L 220,20 L 40,20 L 40,45 L 60,45" fill="none" stroke="#2563EB" stroke-width="1" />
+              </svg>
+            </div>
+            
+            <div class="research-highlights">
+              <span class="hl-item"><span class="hl-dot"></span>Hardware Security</span>
+              <span class="hl-item"><span class="hl-dot"></span>Analog Design</span>
+              <span class="hl-item"><span class="hl-dot"></span>Signal Fingerprinting</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: FEATURED PROJECTS -->
+    <section id="projects" class="projects-section scroll-reveal">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Hardware & Software Deployments</span>
+          <h2 class="section-title">Featured Projects</h2>
+        </div>
+
+        <div class="projects-grid-layout">
+          
+          <!-- Project 1 -->
+          <div class="project-card tilt-card-element" id="proj-1">
+            <div class="proj-img-placeholder">
+              <div class="wave-lines-anim" id="wave-anim-project-1"></div>
+              <span class="proj-category">AI + Signal Processing</span>
+            </div>
+            <div class="proj-body">
+              <h3 class="proj-title">Hybrid AI Model for 3D DOA Estimation</h3>
+              <p class="proj-desc">
+                Designed a hybrid deep neural network model integrated with conventional signal algorithms to estimate the 3D Direction of Arrival (DOA) of sensor signals in noisy multipath fields.
+              </p>
+              <div class="proj-details-box">
+                <div class="p-detail"><strong>Key Innovation:</strong> Joint MUSIC + Deep ResNet architecture reducing computation overhead by 40% while preserving angular resolution.</div>
+                <div class="p-detail"><strong>Outcomes:</strong> Achieved mean square error of <1.2° under -10dB SNR environments, outperforming classical ESPRIT.</div>
+              </div>
+              <div class="proj-tech">
+                <span>MATLAB</span>
+                <span>Python</span>
+                <span>PyTorch</span>
+                <span>DSP</span>
+              </div>
+              <div class="proj-footer">
+                <a href="#" class="github-btn" aria-label="GitHub Repository"><i data-lucide="github"></i> Codebase</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card tilt-card-element" id="proj-2">
+            <div class="proj-img-placeholder">
+              <div class="wave-lines-anim" id="wave-anim-project-2"></div>
+              <span class="proj-category">Embedded Systems</span>
+            </div>
+            <div class="proj-body">
+              <h3 class="proj-title">Adaptive Energy Management for Embedded IoT</h3>
+              <p class="proj-desc">
+                Implemented real-time power gating and frequency scaling algorithms on an ARM Cortex-M micro-unit to schedule power draws intelligently based on battery thresholds and environmental energy availability.
+              </p>
+              <div class="proj-details-box">
+                <div class="p-detail"><strong>Key Innovation:</strong> Custom state machine prioritizing critical telemetry during voltage sag events.</div>
+                <div class="p-detail"><strong>Outcomes:</strong> Expanded active standby lifespans of lithium-iron sensor nodes by over 35%.</div>
+              </div>
+              <div class="proj-tech">
+                <span>C/C++</span>
+                <span>ARM Cortex</span>
+                <span>FreeRTOS</span>
+                <span>LTspice</span>
+              </div>
+              <div class="proj-footer">
+                <a href="#" class="github-btn" aria-label="GitHub Repository"><i data-lucide="github"></i> Codebase</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card tilt-card-element" id="proj-3">
+            <div class="proj-img-placeholder">
+              <div class="wave-lines-anim" id="wave-anim-project-3"></div>
+              <span class="proj-category">FPGA Design</span>
+            </div>
+            <div class="proj-body">
+              <h3 class="proj-title">FPGA-Based Mini Voting System</h3>
+              <p class="proj-desc">
+                Developed an isolated digital electronic voting machine in Verilog HDL. Fully simulated and verified on Intel Cyclone V hardware using modern timing constraints.
+              </p>
+              <div class="proj-details-box">
+                <div class="p-detail"><strong>Key Innovation:</strong> Tamper-resistant state-register hashing logic inside hardware fabrics.</div>
+                <div class="p-detail"><strong>Outcomes:</strong> Completely zero-wait state polling verified with zero collision under heavy concurrent clock inputs.</div>
+              </div>
+              <div class="proj-tech">
+                <span>Verilog HDL</span>
+                <span>ModelSim</span>
+                <span>Quartus Prime</span>
+                <span>RTL Synthesis</span>
+              </div>
+              <div class="proj-footer">
+                <a href="#" class="github-btn" aria-label="GitHub Repository"><i data-lucide="github"></i> Codebase</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="project-card tilt-card-element" id="proj-4">
+            <div class="proj-img-placeholder">
+              <div class="wave-lines-anim" id="wave-anim-project-4"></div>
+              <span class="proj-category">Healthcare IoT</span>
+            </div>
+            <div class="proj-body">
+              <h3 class="proj-title">Real-Time Patient Monitoring in Transit</h3>
+              <p class="proj-desc">
+                Created a rugged, mobile health-telemetry hub combining dual biosensors, low-power cellular GPS links, and real-time anomalous cardiac spike detection.
+              </p>
+              <div class="proj-details-box">
+                <div class="p-detail"><strong>Key Innovation:</strong> High-performance analog frontend noise filtration using customized notch active filtering.</div>
+                <div class="p-detail"><strong>Outcomes:</strong> Delivered robust 99.2% uptime during moving ambulance shock/vibration mock trials.</div>
+              </div>
+              <div class="proj-tech">
+                <span>ESP32</span>
+                <span>Analog Frontend</span>
+                <span>MQTT</span>
+                <span>HTTP REST</span>
+              </div>
+              <div class="proj-footer">
+                <a href="#" class="github-btn" aria-label="GitHub Repository"><i data-lucide="github"></i> Codebase</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5 -->
+          <div class="project-card tilt-card-element" id="proj-5">
+            <div class="proj-img-placeholder">
+              <div class="wave-lines-anim" id="wave-anim-project-5"></div>
+              <span class="proj-category">Technology Platform</span>
+            </div>
+            <div class="proj-body">
+              <h3 class="proj-title">Smart Consultation Booking System</h3>
+              <p class="proj-desc">
+                Architected a modern digital booking engine that manages multi-calendar schedules, live engineer availabilities, and technical consulting requests.
+              </p>
+              <div class="proj-details-box">
+                <div class="p-detail"><strong>Key Innovation:</strong> Adaptive time-slot conflicts algorithm using graph-based matrix node models.</div>
+                <div class="p-detail"><strong>Outcomes:</strong> Reduced user dropoff rate by 60% with instant automated routing to optimal consultants.</div>
+              </div>
+              <div class="proj-tech">
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>JavaScript</span>
+                <span>REST API</span>
+              </div>
+              <div class="proj-footer">
+                <a href="#" class="github-btn" aria-label="GitHub Repository"><i data-lucide="github"></i> Codebase</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: TECHNICAL EXPERTISE -->
+    <section id="skills" class="skills-section scroll-reveal">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">System Capabilities</span>
+          <h2 class="section-title">Technical Expertise</h2>
+        </div>
+
+        <!-- Interactive Chip Map -->
+        <div class="chip-blueprint-container">
+          <div class="blueprint-nav" role="tablist" aria-label="Expertise categories">
+            <button class="blueprint-btn active" role="tab" aria-selected="true" aria-controls="skill-pane-1" id="skill-tab-1">Digital Design</button>
+            <button class="blueprint-btn" role="tab" aria-selected="false" aria-controls="skill-pane-2" id="skill-tab-2">EDA Tools</button>
+            <button class="blueprint-btn" role="tab" aria-selected="false" aria-controls="skill-pane-3" id="skill-tab-3">Embedded Systems</button>
+            <button class="blueprint-btn" role="tab" aria-selected="false" aria-controls="skill-pane-4" id="skill-tab-4">Signal Processing</button>
+            <button class="blueprint-btn" role="tab" aria-selected="false" aria-controls="skill-pane-5" id="skill-tab-5">Programming</button>
+          </div>
+
+          <div class="blueprint-viewport">
+            <div class="blueprint-grid" id="blueprint-visual-wafer">
+              <!-- Grid lines drawn by CSS to mimic silicon wafer blocks -->
+              <div class="chip-block-element active" id="skill-pane-1" role="tabpanel" aria-labelledby="skill-tab-1">
+                <div class="chip-die-header">DIGITAL_DESIGN_BLOCK (REG_BANK)</div>
+                <ul class="chip-specs">
+                  <li><span class="spec-label">Verilog HDL:</span> <span class="spec-bar"><span class="bar-fill" style="width: 90%;"></span></span></li>
+                  <li><span class="spec-label">Digital Electronics:</span> <span class="spec-bar"><span class="bar-fill" style="width: 85%;"></span></span></li>
+                  <li><span class="spec-label">FPGA Logic Design:</span> <span class="spec-bar"><span class="bar-fill" style="width: 80%;"></span></span></li>
+                </ul>
+                <div class="chip-die-spec-overlay">FAB: TSMC 16nm • VOLTAGE: 0.85V</div>
+              </div>
+
+              <div class="chip-block-element hidden" id="skill-pane-2" role="tabpanel" aria-labelledby="skill-tab-2">
+                <div class="chip-die-header">EDA_TOOLS_BLOCK (ACCELERATOR)</div>
+                <ul class="chip-specs">
+                  <li><span class="spec-label">Quartus Prime:</span> <span class="spec-bar"><span class="bar-fill" style="width: 85%;"></span></span></li>
+                  <li><span class="spec-label">ModelSim:</span> <span class="spec-bar"><span class="bar-fill" style="width: 80%;"></span></span></li>
+                  <li><span class="spec-label">MATLAB:</span> <span class="spec-bar"><span class="bar-fill" style="width: 90%;"></span></span></li>
+                  <li><span class="spec-label">LTspice:</span> <span class="spec-bar"><span class="bar-fill" style="width: 85%;"></span></span></li>
+                  <li><span class="spec-label">TCAD Simulations:</span> <span class="spec-bar"><span class="bar-fill" style="width: 75%;"></span></span></li>
+                </ul>
+                <div class="chip-die-spec-overlay">SIM_CLOCK: SYNCHRONOUS</div>
+              </div>
+
+              <div class="chip-block-element hidden" id="skill-pane-3" role="tabpanel" aria-labelledby="skill-tab-3">
+                <div class="chip-die-header">EMBEDDED_SYSTEMS_BLOCK (MCU_CORE)</div>
+                <ul class="chip-specs">
+                  <li><span class="spec-label">Embedded Architectures:</span> <span class="spec-bar"><span class="bar-fill" style="width: 85%;"></span></span></li>
+                  <li><span class="spec-label">IoT Systems Engineering:</span> <span class="spec-bar"><span class="bar-fill" style="width: 90%;"></span></span></li>
+                  <li><span class="spec-label">Hardware System Integration:</span> <span class="spec-bar"><span class="bar-fill" style="width: 85%;"></span></span></li>
+                </ul>
+                <div class="chip-die-spec-overlay">CORE: ARM CORTEX-M4F</div>
+              </div>
+
+              <div class="chip-block-element hidden" id="skill-pane-4" role="tabpanel" aria-labelledby="skill-tab-4">
+                <div class="chip-die-header">SIGNAL_PROCESSING_BLOCK (DSP_ALU)</div>
+                <ul class="chip-specs">
+                  <li><span class="spec-label">DSP Fundamentals:</span> <span class="spec-bar"><span class="bar-fill" style="width: 80%;"></span></span></li>
+                  <li><span class="spec-label">AI-Based Signal Analysis:</span> <span class="spec-bar"><span class="bar-fill" style="width: 75%;"></span></span></li>
+                </ul>
+                <div class="chip-die-spec-overlay">MATH: 32-BIT FIXED-POINT ALU</div>
+              </div>
+
+              <div class="chip-block-element hidden" id="skill-pane-5" role="tabpanel" aria-labelledby="skill-tab-5">
+                <div class="chip-die-header">PROGRAMMING_BLOCK (PERIPHERAL)</div>
+                <ul class="chip-specs">
+                  <li><span class="spec-label">Perl Scripting:</span> <span class="spec-bar"><span class="bar-fill" style="width: 80%;"></span></span></li>
+                  <li><span class="spec-label">C/C++:</span> <span class="spec-bar"><span class="bar-fill" style="width: 85%;"></span></span></li>
+                  <li><span class="spec-label">Python:</span> <span class="spec-bar"><span class="spec-bar"><span class="bar-fill" style="width: 90%;"></span></span></li>
+                </ul>
+                <div class="chip-die-spec-overlay">BUS: 16-BIT APB</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: LEADERSHIP -->
+    <section id="leadership" class="leadership-section scroll-reveal">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Organizational Impact</span>
+          <h2 class="section-title">Leadership & Governance</h2>
+        </div>
+
+        <div class="grid-three-col leadership-grid">
+          <!-- Card 1 -->
+          <div class="leadership-card tilt-card" id="lead-1">
+            <div class="lead-header">
+              <i data-lucide="shield" class="lead-icon"></i>
+              <h3 class="lead-role">Vice Chairperson</h3>
+              <p class="lead-org">The White Helmets</p>
+            </div>
+            <div class="lead-body">
+              <p>Directing operational strategies, safety drills logistics, and societal outreach blueprints for the student volunteer force.</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="leadership-card tilt-card" id="lead-2">
+            <div class="lead-header">
+              <i data-lucide="network" class="lead-icon"></i>
+              <h3 class="lead-role">Outreach Lead</h3>
+              <p class="lead-org">IEEE EDS Student Chapter</p>
+            </div>
+            <div class="lead-body">
+              <p>Pioneering tech seminars on modern VLSI layouts, organizing semiconductor wafers webinars, and managing student device research chapters.</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="leadership-card tilt-card" id="lead-3">
+            <div class="lead-header">
+              <i data-lucide="languages" class="lead-icon"></i>
+              <h3 class="lead-role">Operations Lead</h3>
+              <p class="lead-org">Kannada Literary Association</p>
+            </div>
+            <div class="lead-body">
+              <p>Managing execution schedules, technical infrastructure, and linguistic cultural symposium assemblies at VIT Chennai campus levels.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: ACHIEVEMENTS -->
+    <section id="achievements" class="achievements-section scroll-reveal">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Recognition & Awards</span>
+          <h2 class="section-title">Honors & Achievements</h2>
+        </div>
+
+        <div class="achievement-showcase">
+          <div class="achievement-card" id="feat-ach-card">
+            <div class="achievement-trophy-box">
+              <svg class="trophy-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="gold-shimmer" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#F59E0B" />
+                    <stop offset="50%" stop-color="#FBBF24" />
+                    <stop offset="100%" stop-color="#D97706" />
+                  </linearGradient>
+                </defs>
+                <path d="M30,30 L70,30 L65,70 C65,78 35,78 35,70 Z" fill="url(#gold-shimmer)" stroke="#111827" stroke-width="1.5" />
+                <path d="M 50,75 L 50,88 M 40,88 L 60,88" stroke="#111827" stroke-width="2" />
+                <path d="M30,40 C15,40 15,55 30,55" fill="none" stroke="#FBBF24" stroke-width="2" />
+                <path d="M70,40 C85,40 85,55 70,55" fill="none" stroke="#FBBF24" stroke-width="2" />
+                <circle cx="50" cy="50" r="8" fill="#FFFFFF" fill-opacity="0.2" />
+              </svg>
+            </div>
+            <div class="achievement-details">
+              <div class="ach-medal-badge">NATIONAL FINALIST</div>
+              <h3 class="ach-title">4th Place • Finance Track</h3>
+              <p class="ach-competition">Niti Yukt National Level Case Study Competition</p>
+              <p class="ach-desc">
+                Constructed dynamic capital allocation models, financial hardware risk assessments, and scalability analytics for next-generation deep-tech startups. Outperformed 400+ participating teams.
+              </p>
+            </div>
+            <!-- Interactive glow light -->
+            <div class="ach-glow-layer"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9: EDUCATION -->
+    <section id="education" class="education-section scroll-reveal">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Academic Timeline</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="edu-timeline">
+          <div class="edu-node active">
+            <div class="edu-icon"><i data-lucide="graduation-cap"></i></div>
+            <div class="edu-card">
+              <h3 class="edu-degree">B.Tech Electronics Engineering</h3>
+              <p class="edu-spec">Specialization in VLSI Design & Technology</p>
+              <p class="edu-inst">VIT Chennai • Vellore Institute of Technology</p>
+              <div class="edu-meta-row">
+                <span class="edu-badge"><i data-lucide="calendar"></i> 2024 – 2028</span>
+                <span class="edu-badge"><i data-lucide="map-pin"></i> Chennai, TN</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 10: CONTACT -->
+    <section id="contact" class="contact-section scroll-reveal">
+      <!-- Contact Canvas Background for global connectivity network -->
+      <canvas id="contact-bg-canvas" aria-hidden="true"></canvas>
+
+      <div class="container grid-two-col contact-grid">
+        <div class="contact-info-panel">
+          <h2 class="contact-title">Start a Connection</h2>
+          <p class="contact-subtitle">
+            Whether you want to discuss VLSI designs, drone telemetry architectures, semiconductor device research collaborations, or internship opportunities — feel free to reach out.
+          </p>
+
+          <div class="contact-channels">
+            <div class="channel-item">
+              <div class="ch-icon"><i data-lucide="mail"></i></div>
+              <div class="ch-details">
+                <span class="ch-label">Email</span>
+                <a href="mailto:varun.u2024@vitstudent.ac.in" class="ch-val" id="contact-email">varun.u2024@vitstudent.ac.in</a>
+              </div>
+            </div>
+
+            <div class="channel-item">
+              <div class="ch-icon"><i data-lucide="phone"></i></div>
+              <div class="ch-details">
+                <span class="ch-label">Phone</span>
+                <a href="tel:+918073846618" class="ch-val" id="contact-phone">+91 80738 46618</a>
+              </div>
+            </div>
+
+            <div class="channel-item">
+              <div class="ch-icon"><i data-lucide="linkedin"></i></div>
+              <div class="ch-details">
+                <span class="ch-label">LinkedIn</span>
+                <a href="https://linkedin.com" target="_blank" rel="noopener" class="ch-val" id="contact-linkedin">linkedin.com/in/varun-u</a>
+              </div>
+            </div>
+
+            <div class="channel-item">
+              <div class="ch-icon"><i data-lucide="github"></i></div>
+              <div class="ch-details">
+                <span class="ch-label">GitHub</span>
+                <a href="https://github.com" target="_blank" rel="noopener" class="ch-val" id="contact-github">github.com/varun-u</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-panel">
+          <form class="glass-form" id="contact-message-form" onsubmit="event.preventDefault(); alert('Message simulation sent! Varun U. will reach back soon.');">
+            <div class="form-row-two">
+              <div class="form-group">
+                <label for="form-name">Name</label>
+                <input type="text" id="form-name" placeholder="E.g., Dr. Alice Smith" required>
+              </div>
+              <div class="form-group">
+                <label for="form-email">Email Address</label>
+                <input type="email" id="form-email" placeholder="E.g., alice@university.edu" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="form-subject">Subject</label>
+              <input type="text" id="form-subject" placeholder="Semiconductor research collaboration, internship..." required>
+            </div>
+            <div class="form-group">
+              <label for="form-message">Message</label>
+              <textarea id="form-message" rows="5" placeholder="Detail your hardware integration project, research spec, or engagement inquiry here..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary magnetic" id="form-submit-btn">
+              <span>Transmit Signal</span>
+              <i data-lucide="send"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="main-footer">
+    <div class="container footer-container">
+      <p class="footer-copy">&copy; 2026 Varun U. Designed & Architected with Premium Silicon Aesthetics.</p>
+      <div class="footer-specs">
+        <span>V_OUT: 3.3V</span>
+        <span class="footer-dot"></span>
+        <span>SYS_STATUS: ACTIVE</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core Script File -->
+  <script src="app.js"></script>
+</body>
+</html>
